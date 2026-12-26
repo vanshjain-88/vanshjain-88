@@ -73,15 +73,6 @@ More at [**vanshjain-88.github.io/Portfolio-VJ**](https://vanshjain-88.github.io
 ![Grok Bot](https://img.shields.io/badge/Grok%20Bot-D9955A?style=flat-square)
 
 <div align="center">
-
-### Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=vanshjain-88&theme=dark&hide_border=true&background=0D0D0FFF&ring=D9955A&fire=D9955A&currStreakLabel=ECE6D8&sideLabels=ECE6D8&dates=8F8C85&currStreakNum=ECE6D8&sideNums=ECE6D8&card_width=660" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=vanshjain-88&hide_border=true&background=EFE9DCFF&ring=9A4F1C&fire=9A4F1C&currStreakLabel=151413&sideLabels=151413&dates=5D5A52&currStreakNum=151413&sideNums=151413&card_width=660" />
-  <img alt="GitHub streak stats" src="https://streak-stats.demolab.com/?user=vanshjain-88&hide_border=true&card_width=660" />
-</picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vanshjain-88/vanshjain-88/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vanshjain-88/vanshjain-88/output/github-contribution-grid-snake.svg" />
